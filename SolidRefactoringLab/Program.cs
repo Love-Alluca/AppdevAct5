@@ -56,7 +56,7 @@ public class PlainTextFormatter : IReportFormatter
 {
     static void Main (string[] args)
     {
-        IReportFormatter formatter = new WordFormatter();
+        IReportFormatter formatter = new PdfFormatterFormatter();
 
         ReportManager manager = new ReportManager(formatter);
         manager.GenerateReport();
