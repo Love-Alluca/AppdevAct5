@@ -1,0 +1,16 @@
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.AssemblyInfoInputs.cache
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.AssemblyInfo.cs
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.csproj.CoreCompileInputs.cache
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.exe
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.deps.json
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.runtimeconfig.json
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.runtimeconfig.dev.json
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.dll
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.pdb
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.dll
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\refint\SolidRefactoringLab.dll
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.pdb
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.genruntimeconfig.cache
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\ref\SolidRefactoringLab.dll
+C:\Users\Joshua\Documents\AppdevAct5\SolidRefactoringLab\obj\Debug\net11.0\SolidRef.F1B170A9.Up2Date
